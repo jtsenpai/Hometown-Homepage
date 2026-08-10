@@ -18,6 +18,7 @@ body {
   font-size: 16px;
 }
 
+/* Hero Section */
 .hero {
   background-image: url("./images/lagos.jpg");
   background-size: cover;
@@ -49,9 +50,93 @@ body {
   width: 600px;
   text-align: center;
   padding: 0.8rem 2.5rem;
+  -o-border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
   border-radius: 10px;
 }
 
+/* Activity Section */
+.activities {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.activities-header {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.activity-lists {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.activity {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 10px 20px;
+  margin: 20px 40px;
+}
+
+.activity:hover {
+  background-color: #1d3557;
+  color: #f1faee;
+  border-radius: 10px;
+}
+
+.activity-image {
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+
+.activity-header {
+  font-size: 1.4rem;
+  margin: 10px 0;
+}
+
+.activity-paragraph {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.guide {
+  width: 100vw;
+}
+
+.guide-card {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-evenly;
+  margin: 20px auto;
+  width: 600px;
+  background: #a8dadc;
+  padding: 20px 40px;
+  -o-border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  border-radius: 10px;
+  border-bottom: 5px solid #1d3557;
+}
+
+.guide-image {
+  width: 300px;
+}
+
 img {
-  width: 100px;
+  width: 100%;
+  height: 100%;
 }
